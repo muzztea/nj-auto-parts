@@ -1,0 +1,36 @@
+{
+  "name": "Parts Bench",
+  "owner": "muzztea",
+  "repo": "nj-auto-parts",
+  "tagline": "Where to find car parts for less, and how to keep your car running, from a North Jersey shop's point of view.",
+  "home_title": "Parts Bench: where to buy car parts, oil changes and maintenance advice in North Jersey",
+  "home_desc": "Practical guides to buying car parts (new, aftermarket, used and salvage), getting a good oil change, and keeping up with maintenance, written for drivers in Paterson and North Jersey.",
+  "about_desc": "What Parts Bench is, how we test advice, and who publishes it.",
+  "hero": "Fix it right. Pay less for the parts.",
+  "hero_sub": "Where to buy parts, which brands are worth it, what an oil change should cost and which maintenance actually matters. From people who keep used cars on the road for a living.",
+  "nav": [["Buying parts", "topics/sourcing.html"], ["Oil & fluids", "topics/oil.html"], ["Maintenance", "topics/maintenance.html"], ["DIY", "topics/diy.html"], ["About", "about.html"]],
+  "cats": {
+    "sourcing":    {"label": "Buying parts", "icon": "box", "color": "#1f5f8b", "intro": "Where to buy, OEM vs. aftermarket, brands worth paying for and how to get the right part the first time."},
+    "salvage":     {"label": "Used and salvage", "icon": "recycle", "color": "#4d6b2f", "intro": "Junkyards, pull-your-own yards, remanufactured parts and when used is the smart buy."},
+    "oil":         {"label": "Oil changes and fluids", "icon": "drop", "color": "#a66300", "intro": "Oil types, change intervals, what an oil change should cost, and every other fluid your car needs."},
+    "maintenance": {"label": "Maintenance", "icon": "calendar", "color": "#7b3b8c", "intro": "Maintenance schedules, what's worth doing, what's an upsell and how to find a good mechanic."},
+    "wear":        {"label": "Brakes, tires and batteries", "icon": "disc", "color": "#b03a2e", "intro": "The parts that wear out on every car: when to replace them and what to buy."},
+    "diy":         {"label": "DIY", "icon": "wrench", "color": "#2f3b45", "intro": "Jobs you can do in a driveway with basic tools, step by step, and when to leave it to a shop."},
+    "models":      {"label": "Model guides", "icon": "gear", "color": "#0f6b6b", "intro": "Common problems, parts and maintenance specs for the used cars North Jersey drives most."}
+  },
+  "dealer": {
+    "name": "Exoticar Auto Group",
+    "site": "https://www.exoticarag.com/",
+    "address": "82-88 Essex St., Paterson, NJ 07501",
+    "blurb": "Parts Bench is published by Exoticar Auto Group, a used car dealer on Essex Street in Paterson. If the repair bill is starting to outweigh the car, it may be time to look at something newer.",
+    "links": {
+      "home": "https://www.exoticarag.com/",
+      "inv": "https://www.exoticarag.com/cars-for-sale-in-Paterson-NJ/used_cars",
+      "u10": "https://www.exoticarag.com/search-cars/cheap-cars-under-10000-dollars-Paterson-NJ",
+      "finance": "https://www.exoticarag.com/Dealer-Websites/Exoticar-Auto-Group-NJ/finance.aspx?IsGeneric=0&",
+      "warranty": "https://www.exoticarag.com/used-car-warranty-service-contracts-Paterson-NJ",
+      "contact": "https://www.exoticarag.com/contact-Exoticar-Auto-Group"
+    }
+  },
+  "about_html": "<h2>What this site is</h2><p>Parts Bench is a practical guide to buying car parts and keeping a car healthy without overpaying. We cover where to buy parts in and around North Jersey and online, how to pick between OEM, aftermarket and used, what routine maintenance really needs doing, and jobs you can handle yourself.</p><h2>How we write</h2><ul><li>We name trade-offs, not just winners. The cheapest part is sometimes the right call and sometimes a second repair waiting to happen.</li><li>Specs and intervals come from owner's manuals and manufacturer service information. Your manual wins over anything we say.</li><li>Prices are examples from the time of writing and are dated.</li></ul>"
+}
