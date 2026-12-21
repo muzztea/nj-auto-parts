@@ -67,7 +67,9 @@ class Theme:
         url = b + (path[:-10] if path.endswith("index.html") else path)
         ld = "".join('<script type="application/ld+json">' + json.dumps(o).replace("</", "<\\/") + "</script>" for o in (jsonld or []) if o)
         nav = "".join(f'<a href="{root}{h}">{esc(t)}</a>' for t, h in self.c["nav"])
-        img = f'<meta property="og:image" content="{image}">' if image else ""
+        image = image or b + "share.png"
+        img = f'<meta property="og:image" content="{image}"><meta property="og:locale" content="en_US">'
+        img += "".join(f'<meta name="{n}" content="{esc(v)}">' for n, v in (("google-site-verification", self.c.get("verify", {}).get("google")), ("msvalidate.01", self.c.get("verify", {}).get("bing"))) if v)
         return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -77,7 +79,7 @@ class Theme:
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="{og_type}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="{esc(self.c['name'])}">{img}
-<meta name="twitter:card" content="{'summary_large_image' if image else 'summary'}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{esc(self.c['name'])}" href="{root}feed.xml">
 {FONTS}
@@ -93,7 +95,7 @@ class Theme:
 <footer class="foot"><div class="wrap">
 <div class="fcols"><div>{self.logo(root)}<p>{esc(self.c['tagline'])}</p></div>
 <div><h2>Sections</h2>{''.join(f'<a href="{root}topics/{k}.html">{esc(v["label"])}</a>' for k, v in self.c["cats"].items())}</div>
-<div><h2>More</h2><a href="{root}posts/">All articles</a><a href="{root}about.html">About and disclosure</a><a href="{root}feed.xml">RSS feed</a></div></div>
+<div><h2>More</h2><a href="{root}posts/">All articles</a><a href="{root}about.html">About and disclosure</a><a href="{root}privacy.html">Privacy</a><a href="{root}feed.xml">RSS feed</a></div></div>
 <p class="fine">Prices, store policies and specs change. Always check your owner's manual and confirm fitment by VIN before buying a part. Parts Bench is published by {esc(self.c['dealer']['name'])}; see <a href="{root}about.html">About</a>.</p>
 </div></footer>
 </body>
@@ -140,6 +142,11 @@ class Theme:
 <h2>Who publishes this site</h2>
 <p>Parts Bench is published by <a href="{d['site']}">{esc(d['name'])}</a>, a used car dealership at {esc(d['address'])}. We buy, inspect and recondition cars every week, so we spend a lot of time sourcing parts and keeping older cars healthy. We don't sell parts and we don't take money from parts stores to rank them. When an article mentions the dealership, it's labeled.</p>
 </article></div>"""
+
+
+    def privacy(self, body):
+        return f"""<section class="ahead slim"><div class="wrap">{self.crumbs('', [('Privacy', None)])}<h1>Privacy policy</h1><p class="lede">What this site collects, and what it doesn't.</p></div></section>
+<div class="wrap body"><article class="prose">{body}</article></div>"""
 
     def not_found(self):
         r = f"/{self.c['repo_name']}/"
