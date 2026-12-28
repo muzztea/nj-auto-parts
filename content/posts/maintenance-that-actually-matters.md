@@ -5,8 +5,6 @@ desc: A practical, priority-ranked list of the maintenance that keeps a used car
 lede: We recondition used cars every week, and the pattern is clear: cars that got a handful of basic services on time hold up, and cars that didn't, don't. Most of the rest is optional.
 date: 2026-12-20
 cat: maintenance
-photo: 2018-nissan-altima
-photo_alt: A 2018 Nissan Altima on the lot at Exoticar Auto Group in Paterson. CVT-equipped cars like this one reward on-time fluid service.
 ---
 :::tldr
 - **Never skip:** oil changes on schedule, coolant and brake fluid at their intervals, timing belt on time, tires and brakes inspected.
